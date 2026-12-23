@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-073940-3AA6-RocchelliIrvinePrimeDifferenceTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6149622bb04a113d7f7cd3d70e2b3edf630f65ba11a28678c43a27a9f7344236",
+      "source": {
+        "revision": "177689a9a79ae4729c42515c81e5189a67daf98e",
+        "path": "README.md",
+        "sha256": "0cc5b89e935c80bfe3dadef417f5bc7f5ebb51b227b237b3e37d184c74192911",
+        "authors": [
+          "Alain Rocchelli",
+          "Sean A. Irvine"
+        ],
+        "locator": "OEIS A401609, revision fifteen, lines two through five, nine through eleven and fifteen. Initial counts, table, examples and offset.",
+        "prior_credit": "Alain Rocchelli introduced the sequence. Sean A. Irvine corrected the first term and supplied the table through index two hundred and fifty. The two examples appear in the OEIS entry."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $n\\ge 1$, let $p_n$ be the $n$th prime and put $P_n=\\prod_{j=1}^n p_j$. For each positive divisor $d$ of $P_n$ with $d<p_n$, form the integer $P_n/d-d$. Let $a(n)$ be the number of distinct primes among these differences.\n\nFor each $1\\le n\\le 250$, $a(n)$ equals row $n$ of Sean A. Irvine’s table linked from A401609. All rows are included in the declaration. The first $84$ counts, read across successive rows, are\n\n$(0,1,3,4,4,6,6,8,7,4,4,1,10,10)$\n\n$(5,8,8,5,4,7,6,8,2,10,10,5,3,5)$\n\n$(5,3,5,0,10,11,6,11,6,10,15,4,7,8)$\n\n$(5,4,10,9,7,6,6,5,6,3,6,3,9,5)$\n\n$(7,5,8,3,8,8,4,8,6,6,12,6,6,7)$\n\n$(5,9,5,3,8,9,4,9,13,3,2,10,11,5)$\n\nAt $n=2$ we have $P_2=6$ and $p_2=3$. The allowed divisors $1,2$ give $5,1$. Only $5$ is prime, so $a(2)=1$. The divisor $3$ is excluded.\n\nAt $n=3$ we have $P_3=30$ and $p_3=5$. The allowed divisors $1,2,3$ give $29,13,7$. All three are prime, so $a(3)=3$. The divisor $5$ is excluded.",
+          "title": "The first two hundred and fifty counts of prime differences for primorials",
+          "value": "Exact counts and the two worked examples contain information beyond whether a row has a prime output."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，记第 $n$ 个素数为 $p_n$，令 $P_n=\\prod_{j=1}^n p_j$。对 $P_n$ 的每个满足 $d<p_n$ 的正约数 $d$，计算整数 $P_n/d-d$。用 $a(n)$ 表示这些差中不同素数的个数。\n\n对每个 $1\\le n\\le 250$，$a(n)$ 等于 Sean A. Irvine 在 A401609 所附数表的第 $n$ 项。命题声明中列出全部数值。逐行接读，前 $84$ 项为\n\n$(0,1,3,4,4,6,6,8,7,4,4,1,10,10)$\n\n$(5,8,8,5,4,7,6,8,2,10,10,5,3,5)$\n\n$(5,3,5,0,10,11,6,11,6,10,15,4,7,8)$\n\n$(5,4,10,9,7,6,6,5,6,3,6,3,9,5)$\n\n$(7,5,8,3,8,8,4,8,6,6,12,6,6,7)$\n\n$(5,9,5,3,8,9,4,9,13,3,2,10,11,5)$\n\n当 $n=2$ 时，$P_2=6$，$p_2=3$。可取的约数 $1,2$ 分别给出 $5,1$，其中只有 $5$ 是素数，所以 $a(2)=1$。约数 $3$ 不在范围内。\n\n当 $n=3$ 时，$P_3=30$，$p_3=5$。可取的约数 $1,2,3$ 分别给出 $29,13,7$，均为素数，所以 $a(3)=3$。约数 $5$ 不在范围内。",
+          "title": "前二百五十个素数阶乘的互补约数能产生多少个不同的素数差",
+          "value": "逐项计数和两个算例还给出了每一行有多少个不同的素数值。"
+        }
+      }
+    }
+  }
 }
